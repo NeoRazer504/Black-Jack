@@ -45,7 +45,7 @@ void NewRound()
 void PlaceBets()
 {
     std::this_thread::sleep_for(std::chrono::milliseconds(250));
-    std::cout << "You have " << money << " dollars.\n";
+    std::cout << "You have $" << money << ".\n";
 
     std::this_thread::sleep_for(std::chrono::milliseconds(250));
     std::cout << "How much would you like to bet?: ";
@@ -63,7 +63,7 @@ void PlaceBets()
         if (bet == 0)
         {
             std::this_thread::sleep_for(std::chrono::milliseconds(250));
-            std::cout << "Sorry, you can't bet 0 dollars.\n";
+            std::cout << "Sorry, you can't bet $0.\n";
 
             std::this_thread::sleep_for(std::chrono::milliseconds(250));
             std::cout << "Please enter a valid bet amount: ";
@@ -85,7 +85,7 @@ void ChoosePlayerAction()
 {
     std::string action;
     bool IsValid = false;
-    std::cout << "Would you like to hit or stand?";
+    std::cout << "Would you like to hit or stand? ";
     while(!IsValid)
     {
         std::cin >> action;
@@ -242,7 +242,7 @@ int main()
 {
     srand(std::time(nullptr));
     bool IsPlaying = true;
-    std::cout << "Welcome to Black Jack!\n";
+    std::cout << "Welcome to Blackjack!\n";
     while(IsPlaying)
     {
         NewRound();
@@ -275,7 +275,7 @@ int main()
         }
         else
         {
-            std::cout << "You now have " << money << " dollars.\nWould you like to keep playing?";
+            std::cout << "You now have $" << money << ".\nWould you like to keep playing? ";
             bool IsAnswering = true;
             while(IsAnswering)
             {
